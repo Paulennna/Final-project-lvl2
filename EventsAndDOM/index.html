@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Events & DOM — Mentee</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+
+  <body>
+    <main class="app">
+      <h1>🧩 Eventful To-Do Playground</h1>
+
+      
+      <section>
+        <h2>Counter</h2>
+        <p id="countValue">0</p>
+        <button id="btnIncrement">+1</button>
+      </section>
+      <section>
+        <h2>Theme</h2>
+        <button id="btnTheme">Toggle Theme</button>
+      </section>
+
+    
+      <section>
+        <h2>Tasks</h2>
+        <input id="taskInput" placeholder="Type a task" />
+        <select id="prioritySelect">
+          <option value="low">Low</option>
+          <option value="medium">Medium</option>
+          <option value="high">High</option>
+        </select>
+        <span id="priorityLabel">Priority: Low</span>
+        <button id="btnAdd">Add Task</button>
+        <ul id="taskList"></ul>
+      </section>
+      <section>
+        <form id="demoForm">
+          <input id="nameInput" placeholder="Your name" />
+          <button type="submit">Submit</button>
+        </form>
+        <p id="formMsg"></p>
+      </section>
+      <div id="hoverCard" class="card">Hover me</div>
+    </main>
+  </body>
+</html>
+
+
+

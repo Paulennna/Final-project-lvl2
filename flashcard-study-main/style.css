@@ -1,0 +1,329 @@
+:root {
+  --primary-color: #c85073;
+  --secondary-color: #8495be;
+  --background-dark: #333;
+  --background-light: #ffffff;
+  --text-color: #333;
+  --text-color-light: #ffffff;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--background-dark);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+#whole-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 50px;
+}
+
+#container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 40px;
+}
+
+h2 {
+  -webkit-user-select: none; /* Safari */
+  -moz-user-select: none; /* Firefox */
+  -ms-user-select: none; /* IE 10+ */
+  user-select: none; /* Standard syntax */
+}
+
+#progressValue {
+  -webkit-user-select: none; /* Safari */
+  -moz-user-select: none; /* Firefox */
+  -ms-user-select: none; /* IE 10+ */
+  user-select: none; /* Standard syntax */
+}
+
+#flashcard {
+  width: 625px;
+  height: 375px;
+  color: var(--primary-color);
+  background-color: var(--background-light);
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  border: 2px solid black;
+  border-radius: 5px;
+  perspective: 1000px;
+  position: relative;
+}
+
+#flashcard.flipped {
+  color: var(--background-light);
+  background-color: var(--primary-color);
+}
+
+button {
+  width: 75px;
+  height: 45px;
+  background-color: transparent;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#nextBtn {
+  width: 60px;
+  height: 300px;
+}
+
+#prevBtn {
+  width: 60px;
+  height: 300px;
+}
+
+#correctOrNotBtns {
+  display: flex;
+  gap: 10px;
+}
+
+.closeTop {
+  display: flex;
+  gap: 310px;
+}
+
+progress {
+  width: 375px;
+  height: 27px;
+  background-color: var(--background-light);
+  border: 1px solid black;
+  border-radius: 6px;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+/* Chrome, Safari, Edge */
+progress::-webkit-progress-bar {
+  background-color: var(--background-light);
+  border: 1px solid black;
+  border-radius: 5px;
+}
+
+progress::-webkit-progress-value {
+  background-color: var(--primary-color);
+  border-radius: 5px;
+}
+
+/* Firefox */
+progress::-moz-progress-bar {
+  background-color: var(--primary-color);
+  border-radius: 5px;
+}
+
+#progress {
+  position: relative;
+  display: inline-block;
+}
+
+#progress p {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  margin: 0;
+  font-weight: bold;
+  color: var(--text-color);
+}
+
+#addDialog {
+  border-radius: 5px;
+}
+
+.add-dialog-content {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#editDialog {
+  width: 1000px;
+  height: 600px;
+  border-radius: 5px;
+}
+
+.edit-dialog-content {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.functionBtns {
+  position: fixed;
+  top: 10px;
+  right: 0;
+  /* padding: 10px; */
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+table {
+  border-spacing: 75px 30px;
+  /* text-align: center; */
+}
+
+th {
+  text-align: center;
+  width: 100px;
+}
+
+#snackbar {
+  visibility: hidden;
+  width: 250px;
+  background-color: var(--primary-color);
+  color: #fff;
+  text-align: center;
+  border-radius: 2px;
+  padding: 16px;
+  position: fixed;
+  right: 30px;
+  bottom: 30px;
+  font-size: 17px;
+}
+
+#snackbar.show {
+  visibility: visible;
+  -webkit-animation: fadein 0.5s, fadeout 0.5s 1.5s;
+  animation: fadein 0.5s, fadeout 0.5s 1.5s forwards;
+}
+
+@-webkit-keyframes fadein {
+  from {
+    bottom: 0;
+    opacity: 0;
+  }
+  to {
+    bottom: 30px;
+    opacity: 1;
+  }
+}
+
+@keyframes fadein {
+  from {
+    bottom: 0;
+    opacity: 0;
+  }
+  to {
+    bottom: 30px;
+    opacity: 1;
+  }
+}
+
+@-webkit-keyframes fadeout {
+  from {
+    bottom: 30px;
+    opacity: 1;
+  }
+  to {
+    bottom: 0;
+    opacity: 0;
+  }
+}
+
+@keyframes fadeout {
+  from {
+    bottom: 30px;
+    opacity: 1;
+  }
+  to {
+    bottom: 0;
+    opacity: 0;
+  }
+}
+
+#correctOrNot {
+  display: flex;
+  gap: 50px;
+}
+
+#scoreDisplay {
+  color: var(--primary-color);
+}
+
+#flashcardTable th,
+#flashcardTable td {
+  text-align: center;
+  width: 200px;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  white-space: normal;
+  vertical-align: middle;
+}
+
+#flashcardTable td:last-child {
+  padding: 0;
+}
+
+#groupBtns {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  height: 100%;
+}
+
+#flashcardTable input {
+  width: 95%;
+  border: none;
+  border-bottom: 1px solid #ccc;
+  font-size: 14px;
+  font-family: inherit;
+  padding: 4px 2px;
+  background: transparent;
+  outline: none;
+  box-sizing: border-box;
+  caret-color: var(--primary-color);
+}
+
+#flashcardTable input:focus {
+  border-bottom: 1px solid #000;
+}
+
+@media (max-width: 480px) {
+  #container {
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+  }
+
+  #flashcard {
+    width: 90vw;
+    max-width: 625px;
+    height: 50vh;
+    max-height: 375px;
+  }
+
+  #prevBtn,
+  #nextBtn {
+    width: 12vw;
+    height: 12vw;
+    max-width: 60px;
+    max-height: 60px;
+  }
+
+  #editDialog {
+    width: 95vw;
+    max-width: 1000px;
+    height: 80vh;
+    max-height: 600px;
+  }
+
+  #flashcardTable {
+    width: 100%;
+    table-layout: fixed;
+  }
+}

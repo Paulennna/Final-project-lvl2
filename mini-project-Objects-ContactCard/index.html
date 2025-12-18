@@ -1,0 +1,99 @@
+<!-- ============================================================= 
+ Mini Project — Contact Card
+============================================================= -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Mini Project — Contact Card</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="app">
+      <h1 class="h1">Mini Project — Contact Card</h1>
+
+      <p class="subtitle">Add contacts and mark favorites.</p>
+      <div class="card">
+        <form id="contactForm" class="form" novalidate>
+        
+          <div class="field col-3">
+            <label for="firstName">First name</label>
+            <input
+              id="firstName"
+              name="firstName"
+              type="text"
+              placeholder="Ana"
+              required
+              autocomplete="given-name"
+            />
+          </div>
+
+          
+          <div class="field col-3">
+            <label for="lastName">Last name</label>
+            <input
+              id="lastName"
+              name="lastName"
+              type="text"
+              placeholder="Lopez"
+              required
+              autocomplete="family-name"
+            />
+          </div>
+
+         
+          <div class="field col-4">
+            <label for="email">Email</label>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              placeholder="ana@test.com"
+              required
+              autocomplete="email"
+            />
+          </div>
+
+          
+          <div class="field col-2">
+            <label for="phone">Phone</label>
+            <input
+              id="phone"
+              name="phone"
+              type="tel"
+              placeholder="234"
+              required
+              autocomplete="tel"
+              inputmode="tel"
+            />
+          </div>
+
+         
+          <label class="checkbox" for="fav">
+            <input id="fav" name="fav" type="checkbox" />
+            Mark as favorite
+          </label>
+
+          
+          <div class="actions">
+            <button class="btn btn-primary" type="submit">Add Contact</button>
+            <button class="btn btn-ghost" type="button" id="clearBtn">
+              Clear All
+            </button>
+          </div>
+
+        
+          <div class="toast" id="status" role="status" aria-live="polite" hidden>
+            Contact added ✔
+          </div>
+        </form>
+      </div>
+
+ <div class="list" id="contacts">
+        <div class="empty">No contacts yet — add your first one!</div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

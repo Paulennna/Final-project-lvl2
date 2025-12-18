@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workout Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>💪 Workout Dashboard</h1>
+            <p>Select your muscle day to get started</p>
+        </header>
+
+        <div class="muscle-buttons">
+            <button class="muscle-btn" data-day="push">Push Day</button>
+            <button class="muscle-btn" data-day="pull">Pull Day</button>
+            <button class="muscle-btn" data-day="legs">Leg Day</button>
+            <button class="muscle-btn" data-day="cardio">Cardio</button>
+        </div>
+
+        <div id="loading" class="loading hidden">
+            <div class="spinner"></div>
+            <p>Loading exercises...</p>
+        </div>
+
+        <div id="exercises" class="exercises-container"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
